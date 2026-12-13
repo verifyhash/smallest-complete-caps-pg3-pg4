@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "New Upper Bounds on Smallest Complete Caps t_2(4,q) and t_2(3,q) in PG(4,q) and PG(3,q)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/smallest-complete-caps-pg3-pg4"
+doi: "10.5281/zenodo.25141804"

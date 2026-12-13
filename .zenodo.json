@@ -1,0 +1,35 @@
+{
+  "title": "New Upper Bounds on Smallest Complete Caps t_2(4,q) and t_2(3,q) in PG(4,q) and PG(3,q)",
+  "upload_type": "software",
+  "description": "Five explicit machine-verified complete caps establishing strict new upper bounds t_2(4,17)<=251, t_2(4,19)<=303, t_2(4,23)<=417, t_2(3,61)<=228, and t_2(3,71)<=272, together with their corresponding quasi-perfect linear codes of minimum distance 4 and covering radius 2.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "finite geometry",
+    "projective space",
+    "complete cap",
+    "t_2(N",
+    "q)",
+    "quasi-perfect code",
+    "covering radius",
+    "covering density",
+    "PG(3",
+    "q)",
+    "PG(4",
+    "q)"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/smallest-complete-caps-pg3-pg4/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
